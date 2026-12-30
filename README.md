@@ -1,9 +1,8 @@
 ## Hi there 👋
 
-- yuque: https://www.yuque.com/kakakakayun
 - juejin: https://juejin.cn/user/4139040096926461/posts
   
-上班CRUD写到昏厥<br>
+CRUD写到昏厥<br>
 <img   align="center" src="https://github-readme-stats.vercel.app/api?username=flzj-kl&locale=cn&line_height=33&show_icons=true&hide=&theme=&rank_icon=default"/>
 
 <!--
